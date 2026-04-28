@@ -1,0 +1,15 @@
+[package]
+name = "dggal-rust"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+rust-version.workspace = true
+description = "Native Rust implementation of the DGGAL library"
+
+[dependencies]
+dggal-core = { path = "../dggal-core" }
+dggal-grids = { path = "../dggal-grids", optional = true }
+
+[features]
+default = ["all-grids"]
+all-grids = ["dggal-grids"]

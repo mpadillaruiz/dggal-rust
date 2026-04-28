@@ -1,0 +1,11 @@
+[package]
+name = "dggal-grids"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+rust-version.workspace = true
+description = "All DGGRS grid implementations"
+
+[dependencies]
+dggal-core = { path = "../dggal-core" }
+dggal-proj = { path = "../dggal-proj" }

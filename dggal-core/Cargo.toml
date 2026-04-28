@@ -1,0 +1,9 @@
+[package]
+name = "dggal-core"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+rust-version.workspace = true
+description = "Primitive types, WGS84 constants and the Dggrs trait"
+
+[dependencies]

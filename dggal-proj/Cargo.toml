@@ -1,0 +1,10 @@
+[package]
+name = "dggal-proj"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+rust-version.workspace = true
+description = "Pure projection math (authalic, ri5x6, rHEALPix, icosahedral)"
+
+[dependencies]
+dggal-core = { path = "../dggal-core" }

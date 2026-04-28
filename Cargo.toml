@@ -1,7 +1,18 @@
-[package]
-name = "dggal-rust"
-version = "0.0.6"
+[workspace]
+members = [
+    "dggal-core",
+    "dggal-proj",
+    "dggal-grids",
+    "dggal-rust",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
 edition = "2021"
-description = "The dggal-rust crate"
 license-file = "LICENSE"
 rust-version = "1.88"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
